@@ -4,11 +4,11 @@
 #### Zenab Mahmoud .
 #### Layla Mahamed .
 
-# Description of Almanshah .
-Almanshah is the largest Arab academic forum that unites academics from the Arab population in various fields.
-Almanshah is based on the development of the failure of the Arab population while maintaining partnership and exchanging knowledge and finding opportunities.
+# Description of Almuntada .
+Almuntada is the largest Arab academic forum that unites academics from the Arab population in various fields.
+Almuntada is based on the development of the failure of the Arab population while maintaining partnership and exchanging knowledge and finding opportunities.
 It also gathers a huge knowledge base for all academic activities.
-Almanshah is a reference for the next generation that desires a higher academic education 
+Almuntada is a reference for the next generation that desires a higher academic education 
 
 # The Target of The Project.
 The application allows users to search and find academic people by profession or by place of residence, information on events and podcasts related to the academy.
