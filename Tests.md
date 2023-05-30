@@ -1,4 +1,4 @@
-<html xmlns:o="urn:schemas-microsoft-com:office:office"
+``> # ## ### * 1. > ``<html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
 xmlns="http://www.w3.org/TR/REC-html40">
@@ -374,22 +374,18 @@ table.MsoTableGrid
 
 <div align=right>
 
-
-
-Pass/Fail | Actual result | Expected Results | Test Data(inputs) | Test Steps | Pre-Condition | Test description | Test ID
+Test ID | Test Description | Pre-Condition | Test Steps | Test Data (inputs) | Expected Results | Actual Result | Pass/Fail
 -- | -- | -- | -- | -- | -- | -- | --
-  |   | Language changed to   English | English | Open the home page.   Ensure that the   language change button is present on the page.   Click on the   language change button.   Verify that the   language in the application's interface has changed according to the selected   language. | The option to   change the language is available in the application interface | Change language to English | 1
-  |   | search is displayed   successfully | Clicking on the   menu to select the  search  page. | 1. Click on the menu.   2.Click on search. | The home page is   displayed | Navigate to search   Page | 2
-  |   | The application   updates the selected city | Click on the   dropdown menu ,Select the desired city from the dropdown menu | 1.displays a dropdown menu with city options.                        2.Select the desired   city from the dropdown menu.                                          3.   The application updates the selected city. | The application is   in the search page. | Select City from   Search Page | 3
-  |   | The application   updates the selected scholastic field | Select the desired   scholastic field from the dropdown menu. | 1.displays a dropdown menu with scholastic   field options.                          2.Select the desired scholastic field from the dropdown menu.                                          3.   The application updates the selected scholastic field | The application is   in the search page | Select scholastic   field from Search Page | 4
-  |   | showing detailed information   about it. | Selected search   result | 1.Select City and Scholastic Field    2.Perform Search   3.Verify Search   Results | The application is   on the search page. | Search using the   search button when the name of the city and scholastic field were  selected | 5
-  |   | The application   does not perform the search and displays an error message | Selected scholastic   field    And not Selected city | Select the desired scholastic field from the   dropdown menu. click on the "Search" button in the search page. | The application is   on the search page | Perform Search   (City not selected) | 6
-  |   | The application   displays a form for the user to fill. | Click on the  Join List  button on the search page. | Click on the Join   List  button on the search page. | The application is   on the search page. | On the search page,   select the Join List button | 7
-  |   | The application   sends the form successfully, showing the user a message that he succeeded in   sending and that the form is under scrutiny | providing valid and   complete information in the Join List form fields and submitting the form. | Fill in the   required information in the form fields. | The Join List form   is displayed. | Fill and submit the   Join List form | 8
-  |   | The application   displays an error message indicating the required fields. | submitting the Join   List form without filling in any of the required fields. | Leave all the form   fields empty | The Join List form   is displayed. | Leave the Join List   form empty and submit | 9
-  |   | The application   navigates back to the home page | clicking the logo   button regardless of the current page. | Locate and click on   the application logo | The application is   on any page | Click on the logo   from any  page | 10
-
-
+1 | Change language to English | The option to change the language is available in the application interface | 1. Open the home page. 2. Ensure that the language change button is present on the page. 3. Click on the language change button. 4. Verify that the language in the application's interface has changed according to the selected language. | English | Language changed to English |  | 		
+2 | Navigate to search Page | The home page is displayed | 1. Click on the menu. 2. Click on search. | search is displayed successfully |  | 	
+3 | Select City from Search Page | The application is in the search page | 1. Click on the dropdown menu. 2. Select the desired city from the dropdown menu. 3. The application updates the selected city. | The application updates the selected city	 |  | 	
+4 | Select scholastic field from Search Page | The application is in the search page | 1. Click on the dropdown menu. 2. Select the desired scholastic field from the dropdown menu. 3. The application updates the selected scholastic field. | The application updates the selected scholastic field	 |  | 	
+5 | Search using the search button when the name of the city and scholastic field were selected	The application is on the search page	1. Select City and Scholastic Field 2. Perform Search 3. Verify Search Results	Selected search result | showing detailed information about it	 |  | 	
+6 | Perform Search (City not selected) | The application is on the search page | Select the desired scholastic field from the dropdown menu. Click on the "Search" button in the search page. | Selected scholastic field And not selected city | The application does not perform the search and displays an error message |  | 	
+7 | Fill and submit the Join List form | The application is on the search page. | Fill in the required information in the form fields. | providing valid and complete information in the Join List form fields and submitting the form. | The application sends the form successfully, showing the user a message that he succeeded in sending and that the form is under scrutiny |  | 		
+8 | Leave the Join List form empty and submit | The Join List form is displayed. | Leave all the form fields empty | submitting the Join List form without filling in any of the required fields. | The application displays an error message indicating the required fields |  | 		
+9 | Click on the logo from any page | The application is on any page | Locate and click on the application logo | The application navigates back to the home page |  | 
+10 | Click on the Join List button on the search page. | The application is on the search page. | The application displays a form for the user to fill. |  |
 
 </div>
 
