@@ -11,7 +11,7 @@ It also gathers a huge knowledge base for all academic activities.
 Almuntada is a reference for the next generation that desires a higher academic education 
 
 # The Target of The Project.
-The application allows users to search and find academic people by profession or by place of residence, information on events and podcasts related to the academy.
+The application allows users to search and find academic people by profession or by place of residence, information  podcasts related to the academy.
 
 # Basic Requirements 
 
@@ -21,12 +21,9 @@ The application allows users to search and find academic people by profession or
 2. Search Functionality:
 2.1 By Area .
 2.2 By Academic Field 
-3. Verify Password for Admins .
-4. Add / Delete Events , Podcasts .
-5. Approve / Reject New Filled Forums .
-6. The Application by default begins with Arabic language , and support 2 other languages , English and Hebrew .
-7. The Application will be available for Android & IOS .
-8. Fill the registration forum .
+3. The Application by default begins with Arabic language , and support 2 other languages , English and Hebrew .
+4. The Application will be available for Android & IOS .
+5. Fill the registration forum .
 
 # Non-Functional :
 1. Design: The design of the application should be easy on the eyes and easy to navigate between menus
@@ -73,28 +70,6 @@ The system validates the user's input.
 * Once the registration form is submitted successfully, the system displays your application has been sent to the admin .
 #### Post-Condition : 
 * The forum will be sent to the admin to approve or decline it .
-
-# Use case .
-#### Name : App Management 
-#### Brief Description : The admin wants to manage the content of the application by adding or deleting podcasts or events, and also accepting or rejecting applications from the users.
-#### Actor : Admin 
-#### Pre-Conditions : 
-* The admin has access to a device with an internet connection.
-* The admin has logged in to the application as an admin user.
-#### Basic Flow : 
-* The admin logs in to the application as an admin user.
-* The admin navigates to the admin panel.
-* The admin selects the option to manage podcasts or events.
-* If the admin wants to add a new podcast or event, the admin enters the required details, such as the title, description, and date/time, and submits the form.
-* If the admin wants to delete a podcast or event, the admin selects the podcast or event from the list and clicks the delete button.
-* The system confirms the action with the admin before deleting the selected podcast or event.
-* The admin selects the option to manage user applications.
-* The admin is presented with a list of user applications.
-* The admin can select an application and either accept or reject it.
-* If the admin accepts an application, the user is granted access to the application's features.
-* If the admin rejects an application, the user is notified that their application has been rejected.
-#### Post-Condition : 
-* The admin has successfully managed the content of the application by adding or deleting podcasts or events, and accepting or rejecting applications from the users.
 
 ###Proto Type
 https://pr.to/OEETT4/
