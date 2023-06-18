@@ -32,7 +32,7 @@ The application allows users to search and find academic people by profession or
 
 # Use Cases
 
-![Academic Forum use case diagram](https://user-images.githubusercontent.com/95776482/235197769-f0c0fe6f-1134-433e-836b-a5684ec973bf.png)
+![image](https://github.com/MomenAG/AcademicForum/assets/95776482/8de29d54-0611-4595-8e98-23a4af36caca)
 
 # Use case .
 #### Name : Search for Academics
